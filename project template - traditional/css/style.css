@@ -1,0 +1,782 @@
+@font-face {
+	font-family: 'Beau_rivage';
+	src:url(../fonts/BeauRivage-Regular.ttf);
+}
+@font-face {
+	font-family: 'Belleza';
+	src:url(../fonts/Belleza-Regular.ttf);
+}
+
+
+html {
+	scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+	scroll-padding-top: 40px; /* Matches the height of your fixed .navigation bar */
+}
+
+.container {
+	width: 100vw; /* makes sure that the "container" div is stretched to the left and right edges of our web browser */
+	height: auto;
+}
+
+section {
+	position: relative; /* This is needed so that all of our CSS positionings will work within all of our sections */
+}
+
+/* Typography */
+
+/* For Headers/Titles */
+h1 {
+	font-size: 6em;
+	color: black;
+	position: absolute;
+	left: 50%;
+	top: 15%;
+	transform: translate(-50%,-65%);
+	font-family: Beau_rivage;
+}
+
+/* For Subheaders */
+h2 {
+	font-size: 6em;
+	color: Black;
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%); /* translateX only moves the object horizontally */
+	top: 32px;
+	font-family: Beau_rivage;
+	z-index:5;
+}
+
+/* For Captions */
+h4 {
+	font-size: 1.7em;
+	color: Black;
+	position: absolute;
+	left: 46%;
+	transform: translateX(-50%);
+	bottom: 725px;
+	font-family: Belleza;
+}
+
+p {
+	font-family: Belleza;
+	font-size:3.5em ;
+	color: black ;
+}
+
+
+
+/* Navigation Bar */
+.navigation {
+	width: 100vw;
+	height: 40px;
+	background: #D94D1C;
+	position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
+	z-index: 6; /* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
+}
+
+ul {
+	list-style: none; /* this removes bullet points on our "list" */
+	margin-top: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	font-size: 1.3em;
+}
+
+li {
+	float: right; /* makes all of our links on the right side of the nav bar */
+	margin-left: 20px; /* gives 20px of spacing between each text link */
+}
+
+a {
+	color: white;
+	text-decoration: none; /* removes the underline and blue color of our text links */
+}
+
+li:last-child { /* last-child only targets the last item on our list, which is our home page link */
+	float: left; /* make sure that the home page link is on the left of the page, not the right */
+	margin-left: 0px;
+}
+
+
+/* Home Page CSS */
+
+.home { /* this is the hero image area */
+	width: 100vw; /* makes sure that this section stretches to the entire width of the web browser */
+	height: 100vh; /* same idea but for the vertical height of the web browser */
+	background: #FF9C45;
+}
+
+
+.slider {
+	width: 100vw;
+	height: 500px;
+	position: relative;
+	top: 250px;
+	overflow: scroll;
+}
+
+.slider_box {
+	width: 5181px;
+	height: 500px;
+	position: relative;
+}
+
+.HeroBox1{
+	width: 100vw;
+	height: 500px;
+	background: #D94D1C;
+	float: left;
+}
+.firstimage {
+	width: 600px;
+	height: 350px;
+	background: url("../images/first image.webp");
+	background-size:cover;
+	position: relative;
+	top: 75px;
+	left: 200px;
+	z-index: 3;
+}
+.hero_text {
+	width:350px ;
+	position:relative ;
+	left: 1000px;
+	top: -175px;
+	background: #D94D1C;
+}
+
+
+.HeroBox2{
+	width: 100vw;
+	height: 500px;
+	background: #DF7802;
+	float: left;
+}
+.heromerch {
+	width: 325px;
+	height: 350px;
+	background: url("../images/shirt2.png");
+	background-size:cover;
+	position: relative;
+	top: 100px;
+	left: 150px;
+	z-index: 3;
+}
+.heromerch2{
+	width: 500px;
+	height: 370px;
+	background: url("../images/merchhero 2.png");
+	background-size:cover;
+	position: relative;
+	top: -270px;
+	left: 1100px;
+	z-index: 3;
+}
+.hero_text2 {
+	width:450px ;
+	position:relative ;
+	left: 600px;
+	top: -550px;
+	font-size:3em;
+}
+
+.HeroBox3{
+	width: 100vw;
+	height: 500px;
+	background: #D94D1C;
+	float: left;
+}
+.hero_text3 {
+	width:400px ;
+	position:relative ;
+	left: 650px;
+	top: -625px;
+	font-size:3em;
+}
+.heroimage3{
+	width: 300px;
+	height: 400px;
+	background: url("../images/heroimage3.png");
+	background-size:cover;
+	position: relative;
+	top: 50px;
+	left: 200px;
+	z-index: 3;
+}
+.heroimage4{
+	width: 300px;
+	height: 400px;
+	background: url("../images/heroimage4.png");
+	background-size:cover;
+	position: relative;
+	top: -350px;
+	left: 1200px;
+	z-index: 3;
+}
+
+.one {
+	width: 1000px; /* this section has a fixed width. I recommend doing this for everything outside of the hero image section */
+	height: 100vh;
+	background: #FF9C45;
+	margin: auto; /* makes sure that the section is centered on the page */
+}
+
+.tour7{
+	border: 30px #173E8E solid;
+	width: 850px;
+	hight: 6px;
+	top:630px;
+	left: 60px;
+	position: absolute;
+	transform: rotate(0deg);
+	z-index:2;
+}
+.tour8{
+	border: 30px #AE421D solid;
+	width: 850px;
+	hight: 6px;
+	top:710px;
+	left: 60px;
+	position: absolute;
+	transform: rotate(0deg);
+	z-index:2;
+}
+
+
+.tour_text1 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 150px;
+	background: #AC601D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text2 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 175px;
+	background: #FFAB3D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text3 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 200px;
+	background: #365A0D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text4 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 225px;
+	background: #AE421D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text5 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 250px;
+	background: #FFAB3D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text6 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 275px;
+	background: #AC601D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text7 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 300px;
+	background: #173E8E;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+.tour_text8 {
+	font-family: Belleza;
+	font-size:2em;
+	color: black;
+	width: 910px;
+	height: 60px;
+	position: relative;
+	left: 60px;
+	top: 325px;
+	background: #AE421D;
+	z-index: 3;
+	line-height: 54px;
+	text-indent: 50px;
+}
+
+
+
+
+.two {
+	width: 1000px;
+	height: 100vh;
+	background: #FF9C45;
+	margin: auto;
+}
+
+.musicbox{
+	border: 100px #AC601D solid;
+	width: 800px;
+	hight: 6px;
+	top:-30px;
+	left: 0px;
+	position: relative;
+	transform: rotate(0deg);
+	z-index:1;
+}
+.musicbox2{
+	border: 70px #FB8F53 solid;
+	width: 200px;
+	hight: 3px;
+	top:350px;
+	left: 640px;
+	position: absolute;
+	transform: rotate(0deg);
+	z-index:1;
+	border-radius: 30px;
+}
+.musicbox3{
+	border: 75.5px black solid;
+	width: 205px;
+	hight: 3.5px;
+	top:344.5px;
+	left: 631.5px;
+	position: absolute;
+	transform: rotate(0deg);
+	z-index:1;
+	border-radius: 35px;
+}
+.musicimage {
+	width: 600px;
+	height: 350px;
+	background: url("../images/musicimage.png");
+	background-size:cover;
+	position: relative;
+	top: 50px;
+	left:7px;
+	z-index: 3;
+	border:7px black solid;
+	border-radius: 30px;
+}
+.backgroundbox1{
+	border: 70px #D6731C solid;
+	width: 20px;
+	hight: 50px;
+	top:150px;
+	left: 210px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox2{
+	border: 70px #FFC232 solid;
+	width: 20px;
+	hight: 50px;
+	top:90px;
+	left: 410px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox3{
+	border: 70px #D6731C solid;
+	width: 20px;
+	hight: 50px;
+	top:150px;
+	left: 615px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox4{
+	border: 70px #D94D1C solid;
+	width: 20px;
+	hight: 50px;
+	top:200px;
+	left: 820px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox5{
+	border: 70px #1548AF solid;
+	width: 20px;
+	hight: 50px;
+	top:420px;
+	left: 820px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox6{
+	border: 70px #FFC232 solid;
+	width: 30px;
+	hight: 1000px;
+	top:350px;
+	left: 615px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox7{
+	border: 70px #FFC232 solid;
+	width: 30px;
+	hight: 1000px;
+	top:550px;
+	left: 30px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox8{
+	border: 70px #D6731C solid;
+	width: 30px;
+	hight: 1000px;
+	top:600px;
+	left: 215px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox9{
+	border: 70px #6E1716 solid;
+	width: 30px;
+	hight: 1000px;
+	top:670px;
+	left: 410px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox10{
+	border: 70px #3D6C08 solid;
+	width: 30px;
+	hight: 1000px;
+	top:570px;
+	left: 615px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox11{
+	border: 70px #D6731C solid;
+	width: 20px;
+	hight: 50px;
+	top:660px;
+	left: 820px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox12{
+	border: 70px #1548AF solid;
+	width: 30px;
+	hight: 1000px;
+	top:740px;
+	left: 30px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:0;
+	border-radius: 35px;
+}
+.backgroundbox13{
+	border: 70px #D94D1C solid;
+	width: 30px;
+	hight: 1000px;
+	top:930px;
+	left: 30px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:1;
+	border-radius: 35px;
+}
+.backgroundbox14{
+	border: 70px #FFC232 solid;
+	width: 30px;
+	hight: 1000px;
+	top:830px;
+	left: 210px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:1;
+	border-radius: 35px;
+}
+.backgroundbox15{
+	border: 70px #D94D1C solid;
+	width: 30px;
+	hight: 1000px;
+	top:820px;
+	left: 620px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:1;
+	border-radius: 35px;
+}
+.backgroundbox16{
+	border: 70px #3D6C08 solid;
+	width: 30px;
+	hight: 1000px;
+	top:900px;
+	left: 820px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:1;
+	border-radius: 35px;
+}
+.backgroundbox17{
+	border: 70px #3D6C08 solid;
+	width: 30px;
+	hight: 1000px;
+	top:200px;
+	left: 30px;
+	position: absolute;
+	transform: rotate(90deg);
+	z-index:1;
+	border-radius: 35px;
+}
+
+.music_text {
+	width:330px ;
+	position:relative ;
+	left: 645px;
+	top: -200px;
+	background: #FB8F53;
+	z-index: 3;
+}
+
+.three {
+	width: 1000px;
+	height: 300px;
+	background: #FF9C45;
+	margin: auto;
+}
+.merch11{
+	width: 200px;
+	height: 250px;
+	left: 100px;
+	top: 200px;
+	position: relative;
+	border-radius: 0px;
+	background: #D16311;
+	z-index:2;
+}
+.merch12{
+	width: 150px;
+	height: 150px;
+	left: 125px;
+	top: -20px;
+	position: relative;
+	border-radius: 0px;
+	background: #DC7D05;
+	z-index:2;
+}
+.shirt1 {
+	width: 125px;
+	height: 125px;
+	background: url("../images/shirt1.png");
+	background-size:cover;
+	position: relative;
+	top: -160px;
+	left: 135px;
+	z-index: 3;
+}
+.merch21{
+	width: 200px;
+	height: 250px;
+	left: 405px;
+	top: -325px;
+	position: relative;
+	border-radius: 0px;
+	background: #D37F0A;
+	z-index:2;
+}
+.merch22{
+	width: 150px;
+	height: 150px;
+	left: 430px;
+	top: -550px;
+	position: relative;
+	border-radius: 0px;
+	background: #A94A0A;
+	z-index:2;
+}
+.shirt2 {
+	width: 125px;
+	height: 125px;
+	background: url("../images/shirt2.png");
+	background-size:cover;
+	position: relative;
+	top: -690px;
+	left: 443px;
+	z-index: 4;
+}
+.merch31{
+	width: 200px;
+	height: 250px;
+	left: 705px;
+	top: -850px;
+	position: relative;
+	border-radius: 0px;
+	background: #B04006;
+	z-index:2;
+}
+.merch32{
+	width: 150px;
+	height: 150px;
+	left: 730px;
+	top: -1075px;
+	position: relative;
+	border-radius: 0px;
+	background: #D96410;
+	z-index:2;
+}
+.shirt3 {
+	width: 125px;
+	height: 125px;
+	background: url("../images/shirt3.png");
+	background-size:cover;
+	position: absolute;
+	top: 235px;
+	left: 743px;
+	z-index: 4;
+}
+.merch_text1 {
+	font-family: Belleza;
+	font-size:1em;
+	color: black;
+	width: 250px;
+	height: 50px;
+	position: absolute;
+	left: 80px;
+	top: 400px;
+	z-index: 3;
+	line-height: 20px;
+	text-indent: 30px;
+}
+.merch_text2 {
+	font-family: Belleza;
+	font-size:1em;
+	color: black;
+	width: 170px;
+	height: 50px;
+	position: absolute;
+	left: 420px;
+	top: 390px;
+	z-index: 3;
+	line-height: 20px;
+	/*text-indent: 30px;*/
+}
+.merch_text3 {
+	font-family: Belleza;
+	font-size:1em;
+	color: black;
+	width: 170px;
+	height: 50px;
+	position: absolute;
+	left: 720px;
+	top: 390px;
+	z-index: 3;
+	line-height: 20px;
+	/*text-indent: 30px;*/
+}
+
+
+
+.four {
+	width: 1000px;
+	height: 300px;
+	background: #FF9C45;
+	margin: auto;
+}
+
+.footer {
+	width: 100vw;
+	height: 100px;
+	background: #D94D1C;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
